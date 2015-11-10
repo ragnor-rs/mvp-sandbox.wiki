@@ -4,13 +4,13 @@
 Create new package side by side with core and app packages. The package should have the following structure:
 
 io.reist.sendbox<br /> 
-|_core
-|_app
-|_mynewfeature
-  |_mvp
-  | |_model
-  | |_view
-  | |_presenter
+|_core<br /> 
+|_app<br /> 
+|_mynewfeature<br /> 
+  |_mvp<br /> 
+  | |_model<br /> 
+  | |_view<br /> 
+  | |_presenter<br /> 
   |_di (optional)
 
 
