@@ -13,4 +13,9 @@ io.reist.sendbox<br />
   | |_presenter<br /> 
   |_di (optional)
 
+## Implement your view (activity or fragment) and presenter (business logic layer) and make them inherit BaseFragment (BaseActivity) and BasePresenter with provides clean interfaces with simple instructions.
 
+##Creating dagger2 component
+BaseFragment make you implement inject method, where you should provide Dagger2 Component. This is made to provide simple api of creating feature-scoped components.
+
+##This is pretty much it. You can start coding your beautiful feature now
