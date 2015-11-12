@@ -19,5 +19,5 @@ Implement your view (activity or fragment) and presenter (business logic layer) 
 ### Creating dagger2 component
 BaseFragment make you implement inject method, where you should provide Dagger2 Component. This is made to provide simple api of creating feature-scoped components. Register your component in [SandboxApplication.buildComponentFor()](https://github.com/ragnor-rs/mvp-sandbox/blob/develop/app%2Fsrc%2Fmain%2Fjava%2Fio%2Freist%2Fsandbox%2Fapp%2FSandboxApplication.java#L25) method.
 
-### And there you go!
+### Good to go
 This is pretty much it. You can start coding your beautiful feature now
