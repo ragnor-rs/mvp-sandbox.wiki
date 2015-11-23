@@ -22,10 +22,10 @@ public class TestFragment extends BaseFragment<TestPresenter, TestComponent> imp
 BaseFragment make you implement inject method.
 Like so:
     
-    @Override
-    protected void inject(Object component) {
-        ((TestComponent) component).inject(this);
-    }
+   @Override
+   protected void inject(Object component) {
+       ((TestComponent) component).inject(this);
+   }
 
 
 This is made to provide simple api of creating feature-scoped components. Register your component in [SandboxApplication.buildComponentFor()](https://github.com/ragnor-rs/mvp-sandbox/blob/develop/app%2Fsrc%2Fmain%2Fjava%2Fio%2Freist%2Fsandbox%2Fapp%2FSandboxApplication.java#L25) method.
