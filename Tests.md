@@ -6,7 +6,7 @@ To work on unit or instrumentation test, switch the Test Artifact in the Build V
 
 Also you can use these gradle commands:
 * To run unit tests - `gradlew test`
-* To run instrumentation test - `gradlew connectedCheck`
+* To run instrumentation tests - `gradlew connectedCheck`
 
 To read more about unit tests you can use these links: [1](http://www.vogella.com/tutorials/AndroidTesting/article.html), [2](http://developer.android.com/training/testing.html)
 
