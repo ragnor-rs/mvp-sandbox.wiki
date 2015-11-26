@@ -4,7 +4,10 @@ Currently there are tests covering *User* feature. There are two test flavors wh
 
 To work on unit or instrumentation test, switch the Test Artifact in the Build Variants view. Good explanation how to do it you can find [here](https://github.com/mutexkid/android-studio-robolectric-example).
 
-To read more about unit tests you can use these links: [1](http://www.vogella.com/tutorials/AndroidTesting/article.html), [2](http://developer.android.com/training/testing.html)
+You can use these gradle commands:
+* To run unit tests - `gradlew test`
+* To run instrumentation test - `gradlew connectedCheck`
 
+To read more about unit tests you can use these links: [1](http://www.vogella.com/tutorials/AndroidTesting/article.html), [2](http://developer.android.com/training/testing.html)
 
 
