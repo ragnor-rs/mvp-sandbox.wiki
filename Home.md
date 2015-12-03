@@ -1,3 +1,3 @@
-For more information on Visum, please, visit https://github.com/ragnor-rs/visum/wiki
+This is documentation for Visum sample app
 
-The description of tests: https://github.com/ragnor-rs/mvp-sandbox/wiki/Tests
+For more information on Visum, please, visit https://github.com/ragnor-rs/visum/wiki
